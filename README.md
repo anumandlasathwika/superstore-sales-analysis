@@ -48,4 +48,6 @@ Developed practical skills in data cleaning, Excel formulas, Pivot Tables, data 
 
 ## Dashboard Preview
 
-![Superstore Sales Dashboard](Screenshot%202026-11-10%20130429.png)
+![Superstore Sales Dashboard](dashboard.png)
+
+
